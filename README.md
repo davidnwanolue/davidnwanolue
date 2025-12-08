@@ -1,4 +1,4 @@
-🌟 Hi, I'm David Nwano — Python Automation Developer
+🌟 Hi, I'm David Nwanolue — Python Automation Developer
 
 Focused on building real-world automation tools, GUIs, and browser bots.
 
