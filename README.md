@@ -23,4 +23,4 @@ A Roblox driving game in development. In a scrolling test with 150 cars, the inv
 
 I use AI coding tools to build prototypes. Each project note explains my decisions, what the tools helped implement and how the work was checked.
 
-[Python exercises](https://github.com/davidnwanolue/python-automation-projects) · [LinkedIn](https://www.linkedin.com/in/david-nwanolue/)
+[Python exercises](https://github.com/davidnwanolue/python-automation-projects) · [LinkedIn](https://www.linkedin.com/in/david-nwanolue-65864a39a/)
