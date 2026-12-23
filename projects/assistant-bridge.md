@@ -1,4 +1,4 @@
-[← Profile](https://github.com/Delokai)
+[← Profile](https://github.com/davidnwanolue)
 
 # A second opinion without a second editor
 
