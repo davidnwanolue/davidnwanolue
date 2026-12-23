@@ -1,0 +1,29 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1160" height="246" viewBox="0 0 1160 246" role="img" aria-label="David Nwanolue, applied AI and software engineering">
+<defs>
+<linearGradient id="bg"><stop stop-color="#081322"/><stop offset="1" stop-color="#162544"/></linearGradient>
+<linearGradient id="layer" x2="1" y2="1"><stop stop-color="#184598"/><stop offset=".62" stop-color="#347df4"/><stop offset="1" stop-color="#7dc9f7"/></linearGradient>
+<linearGradient id="top" x2="1" y2="1"><stop stop-color="#1b7cba"/><stop offset="1" stop-color="#53f8cc"/></linearGradient>
+<pattern id="dot" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.15" fill="#6998df" opacity=".29"/></pattern>
+<path id="tile" d="M-104 -5L-9 -51 Q0 -55 9 -51L104 -5Q114 0 104 5L9 51Q0 55 -9 51L-104 5Q-114 0 -104 -5Z"/>
+</defs>
+<rect width="1160" height="246" rx="18" fill="url(#bg)"/><rect x="600" width="560" height="246" rx="18" fill="url(#dot)"/>
+<g fill="none" stroke="#5489d0" stroke-width="1.7" opacity=".77">
+<path d="M655 74H742L838 121M704 194H762L849 153M957 152L1046 195H1156M977 88L1042 56H1104M811 46L900 91M942 202L981 223H1050"/>
+<path d="M703 128H767L864 175M987 123H1124" stroke-dasharray="5 7"/>
+</g><g fill="#52e9ca" stroke="#204464" stroke-width="5">
+<circle cx="655" cy="74" r="6"/><circle cx="762" cy="194" r="6"/><circle cx="1104" cy="56" r="6"/><circle cx="1046" cy="195" r="6"/><circle cx="811" cy="46" r="6"/><circle cx="1050" cy="223" r="6"/>
+</g>
+<g transform="translate(905 124)" stroke-width="2">
+<use xlink:href="#tile" y="52" fill="#132c64" stroke="#5286f9"/>
+<use xlink:href="#tile" y="32" fill="#1d489f" stroke="#70a9ff"/>
+<use xlink:href="#tile" y="7" fill="#123774" stroke="#4189f1"/>
+<use xlink:href="#tile" fill="url(#layer)" stroke="#9fcfff"/>
+<use xlink:href="#tile" y="-35" fill="#057c99" stroke="#62e0ea"/>
+<use xlink:href="#tile" y="-43" fill="url(#top)" stroke="#98fbed"/>
+<path d="M-22 -56L-51 -43L-22 -30M22 -56L51 -43L22 -30M16 -62L-14 -24" stroke="white" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="50" y="65" font-family="monospace" font-size="17" font-weight="bold" letter-spacing="3.1" fill="#63e8d0">APPLIED AI  /  SOFTWARE ENGINEERING</text>
+<text x="48" y="147" font-weight="700" font-size="72" letter-spacing="-2.7" fill="#f3f8ff">David Nwanolue</text>
+<text x="51" y="198" font-size="25" fill="#bacce5">Computer Science  ·  Maynooth University</text>
+</g></svg>

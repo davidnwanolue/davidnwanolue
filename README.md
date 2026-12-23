@@ -1,158 +1,26 @@
-🌟 Hi, I'm David Nwanolue — Python Automation Developer
+![David Nwanolue — Applied AI and software engineering](https://raw.githubusercontent.com/Delokai/Delokai/main/assets/header.svg)
 
-Focused on building real-world automation tools, GUIs, and browser bots.
+I’m a third-year **Computer Science student at Maynooth University**, graduating in 2028. I’m looking for a **summer 2027 internship** in software engineering or applied AI in Ireland.
 
-<p align="left"> <img src="https://img.shields.io/badge/Python-Expertise-blue?logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Automation-Scripts-green" /> <img src="https://img.shields.io/badge/Currently%20Learning-APIs%20%7C%20Selenium%20%7C%20Tkinter-orange" /> </p>
+I started with Python scripts that organised files. Lately I’ve been exploring how two coding assistants can review each other’s work without both editing the same project.
 
-I’m studying Computer Science and building a portfolio of automation projects to prepare for internships and future software engineering roles.
+## Selected projects
 
-This GitHub documents my day-by-day journey learning:
+### [AI assistant bridge](https://github.com/Delokai/Delokai/blob/main/projects/assistant-bridge.md)
+A local bridge lets Claude Code and Codex ask each other questions. A separate handover log checks for conflicting claims on the same Roblox Studio session.
 
-Python automation
+`Node.js` `Model Context Protocol` `Obsidian`
 
-APIs
+### [Raftivo](https://github.com/Delokai/Delokai/blob/main/projects/raftivo.md) · [Try the demo ↗](https://raftivo-demo.pages.dev/)
+A prototype for Irish tradespeople chasing unpaid invoices. Import a PDF locally, check the balance and preview a reminder without sending an email.
 
-Web scraping
+`TypeScript` `Next.js` `Playwright`
 
-Browser automation (Selenium)
+### [Brick Derby](https://github.com/Delokai/Delokai/blob/main/projects/brick-derby.md)
+A Roblox driving game in development. In a scrolling test with 150 cars, the inventory kept at most 16 vehicle tiles loaded at once.
 
-GUI development
+`Luau` `Roblox Studio`
 
-Real-world scripting
+I use AI coding tools to build prototypes. Each project note explains my decisions, what the tools helped implement and how the work was checked.
 
-Logging & debugging
-
-🚀 Highlights of My Automation Journey
-🟦 Day 1 — CSV Cleaner
-
-Removes duplicate rows from CSV files.
-Skills: CSV handling, file I/O, data cleaning.
-
-🟩 Day 2 — File Renamer Script
-
-Batch-renames files in a folder automatically.
-Skills: OS module, loops, safe renaming.
-
-🟨 Day 3 — Folder Organizer
-
-Sorts files into Images / Documents / Code / Other.
-Skills: Automation, file movement, extension mapping.
-
-🟧 Day 4 — File Search Tool
-
-Searches files by keyword.
-Skills: Directory traversal, string matching.
-
-🟥 Day 5 — Text Content Search
-
-Finds target words inside .txt files.
-Skills: Text parsing, file handling.
-
-🟫 Day 6 — Password Generator
-
-Generates secure random passwords.
-Skills: Random module, string ops.
-
-🟪 Day 7 — Web Scraper (BeautifulSoup)
-
-Extracts live BBC News headlines.
-Skills: Requests, BeautifulSoup, HTML parsing.
-
-🔵 Day 8 — API Automation Script
-
-Fetches live data from an external API.
-Skills: JSON, API requests, data formatting.
-
-🔹 Day 10 — Email Automation
-
-Sends emails automatically using Python.
-Skills: SMTP, automation workflows.
-
-🔸 Day 11 — Logging System
-
-Creates timestamped logs for scripts.
-Skills: Logging library, program monitoring.
-
-🟣 Day 12 — GUI Basics (Tkinter)
-
-My first window with input, button, and dynamic text.
-Skills: GUI layout, event handling.
-
-🟠 Day 13 — GUI File Organizer App
-
-A full desktop tool for organizing folders.
-Skills: GUI automation, real-world scripting.
-
-🟡 Day 14 — Web Automation (Selenium)
-
-A browser bot that opens Chrome and performs a Google search.
-Skills: Web interaction, waits, selectors, automation flows.
-
-🛠 Tech Stack & Skills
-Languages
-
-Python
-
-Java (beginner — from uni coursework)
-
-Python Skills
-
-Automation & scripting
-
-File handling
-
-GUI apps (Tkinter)
-
-Web scraping (BeautifulSoup)
-
-Browser automation (Selenium)
-
-APIs & JSON
-
-Logging / debugging
-
-SMTP email
-
-Error handling
-
-Tools
-
-Git & GitHub
-
-VS Code
-
-ChromeDriver
-
-pip / virtual environments
-
-📈 GitHub Stats
-<p align="left"> <img src="https://github-readme-stats.vercel.app/api?username=Delokai&show_icons=true&theme=tokyonight" height="150"/> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Delokai&layout=compact&theme=tokyonight" height="150"/> </p>
-🎯 Current Focus
-
-Building daily Python automation projects
-
-Becoming internship-ready
-
-Strengthening fundamentals
-
-Growing my portfolio
-
-Learning real engineering tools
-
-🔮 Future Goals
-
-Build a complete desktop app
-
-Learn object-oriented programming
-
-Build API dashboards
-
-Develop advanced Selenium bots
-
-Learn backend fundamentals (Flask/FastAPI)
-
-Get my first software internship
-
-📬 Contact
-
-More contact links coming soon. For now, feel free to reach out via GitHub.
+[Python exercises](https://github.com/Delokai/python-automation-projects) · [LinkedIn](https://www.linkedin.com/in/david-nwanolue/)
